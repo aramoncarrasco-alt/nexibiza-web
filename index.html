@@ -4,14 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nex Ibiza Technology — Webs y asistentes con IA para pequeños negocios</title>
+<link rel="icon" href="logo.png">
 <style>
   :root{ --navy:#0B2545; --turq:#13C4A3; --white:#FFFFFF; --ink:#1c2b3a; }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--ink);background:#f6f9fb;line-height:1.55}
-  header{background:var(--navy);color:var(--white);padding:18px 24px;display:flex;align-items:center;gap:16px}
-  header img{width:56px;height:56px;border-radius:12px}
-  header h1{font-size:1.35rem;font-weight:600}
-  header small{color:var(--turq);letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;display:block}
+  header{background:var(--navy);color:var(--white);padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:3px solid var(--turq);position:sticky;top:0;z-index:5}
+  header .marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem}
+  header .marca img{width:40px;height:40px;border-radius:8px;object-fit:cover}
+  header .marca span{color:var(--turq)}
+  header nav a{color:#dbe8f3;text-decoration:none;margin-left:18px;font-size:.95rem}
+  .banner{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+  .titulo{background:var(--navy);color:var(--white);text-align:center;padding:28px 24px 30px;border-top:3px solid var(--turq)}
+  .titulo h1{font-size:2.4rem;font-weight:800;line-height:1.15}
+  .titulo h1 span{color:var(--turq)}
+  .titulo p{color:#cfe3f5;margin-top:8px}
+  @media(max-width:560px){header nav{display:none}.titulo h1{font-size:1.8rem}}
   .hero{background:var(--navy);color:var(--white);text-align:center;padding:56px 24px 64px}
   .hero h2{font-size:1.9rem;max-width:760px;margin:0 auto 16px;font-weight:600}
   .hero p{max-width:640px;margin:0 auto 26px;color:#cfe3f5;font-size:1.05rem}
@@ -35,9 +43,11 @@
 </head>
 <body>
 <header>
-  <img src="logo.png" alt="Logo Nex Ibiza Technology">
-  <div><h1>Nex Ibiza Technology</h1><small>Hecho en Ibiza, con inteligencia artificial</small></div>
+  <div class="marca"><img src="logo.png" alt="Logo Nex Ibiza Technology"><div>Nex Ibiza <span>Technology IA</span></div></div>
+  <nav><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
 </header>
+<img class="banner" src="hero.jpg" alt="Es Vedrà al atardecer, Ibiza">
+<div class="titulo" id="inicio"><h1>Nex Ibiza <span>Technology IA</span></h1><p>Hecho en Ibiza, con inteligencia artificial</p></div>
 
 <div class="hero">
   <h2>Tu web, tu WhatsApp y tus facturas en Excel. Cosas sencillas, bien hechas.</h2>
@@ -45,7 +55,7 @@
   <a class="btn" href="mailto:info@nexibiza.es">Escríbenos: info@nexibiza.es</a>
 </div>
 
-<section>
+<section id="servicios">
   <h3>Servicios <span class="badge">presupuesto por escrito</span></h3>
   <div class="cards">
     <div class="card"><h4>Landing page</h4><p>Una página para vender o para que te llamen, con textos y formulario.</p><p class="precio">Precio por escrito</p></div>
@@ -70,7 +80,7 @@
   <p class="nota">Un asistente automático se presenta siempre como tal y te ofrece hablar con una persona directamente.</p>
 </section>
 
-<section>
+<section id="contacto">
   <div class="contacto">
     <h3 style="color:#fff">Contacto</h3>
     <p>Escríbenos y te respondemos lo antes posible.</p>
