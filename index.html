@@ -59,6 +59,10 @@
   .benef{font-weight:600;color:var(--navy);margin-bottom:6px}
   .sub{color:#cfe3f5;font-size:1rem;margin:10px auto 0;max-width:620px}
   @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#25D366;color:#073b1d;font-weight:700;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);font-size:1rem}
+  .wa-nota{font-size:.85rem;margin-top:10px;color:#cfe3f5}.wa-nota a{color:#fff;text-decoration:underline}
+  .btn.wa{background:#25D366;margin-left:8px}
 </style>
 </head>
 <body>
@@ -74,7 +78,7 @@
 <div class="hero">
   <h2>Tu web, tu WhatsApp y tus facturas en Excel. Cosas sencillas, bien hechas.</h2>
   <p>Trabajo de una persona, apoyado en inteligencia artificial, para pequeñas empresas. Te damos el presupuesto por escrito antes de empezar.</p>
-  <a class="btn" href="mailto:info@nexibiza.es">Escríbenos: info@nexibiza.es</a>
+  <a class="btn" href="mailto:info@nexibiza.es">Escríbenos: info@nexibiza.es</a> <a class="btn wa" href="https://wa.me/34651881903?text=Hola%2C%20vengo%20de%20nexibiza.es%20y%20quiero%20informaci%C3%B3n" rel="noopener" target="_blank">Escríbenos por WhatsApp</a><p class="wa-nota">Si nos escribes por WhatsApp, usaremos tu mensaje solo para responderte. <a href="#privacidad">Ver política de privacidad</a></p>
 </div>
 
 <section id="servicios">
@@ -107,6 +111,7 @@
     <h3 style="color:#fff">Contacto</h3>
     <p>Escríbenos y te respondemos lo antes posible.</p>
     <p style="margin-top:14px"><a href="mailto:info@nexibiza.es">info@nexibiza.es</a></p>
+    <p style="margin-top:14px"><a class="btn wa" href="https://wa.me/34651881903?text=Hola%2C%20vengo%20de%20nexibiza.es%20y%20quiero%20informaci%C3%B3n" rel="noopener" target="_blank">Escríbenos por WhatsApp</a></p><p class="wa-nota">Si nos escribes por WhatsApp, usaremos tu mensaje solo para responderte. <a href="#privacidad">Ver política de privacidad</a></p>
     <form id="cf" style="max-width:480px;margin:22px auto 0;text-align:left" onsubmit="return enviar(event)">
       <label>Tu nombre<br><input name="n" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></label>
       <label>Tu correo<br><input name="c" type="email" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></label>
@@ -183,5 +188,6 @@
   <a href="#aviso-legal">Aviso legal</a> · <a href="#privacidad">Política de privacidad</a><br>
   Esta web no usa cookies ni analítica: no hay nada que aceptar.
 </footer>
+<a class="wa-float" href="https://wa.me/34651881903?text=Hola%2C%20vengo%20de%20nexibiza.es%20y%20quiero%20informaci%C3%B3n" rel="noopener" target="_blank" aria-label="WhatsApp">Escríbenos por WhatsApp</a>
 </body>
 </html>
