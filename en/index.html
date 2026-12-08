@@ -59,6 +59,10 @@
   .benef{font-weight:600;color:var(--navy);margin-bottom:6px}
   .sub{color:#cfe3f5;font-size:1rem;margin:10px auto 0;max-width:620px}
   @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#25D366;color:#073b1d;font-weight:700;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);font-size:1rem}
+  .wa-nota{font-size:.85rem;margin-top:10px;color:#cfe3f5}.wa-nota a{color:#fff;text-decoration:underline}
+  .btn.wa{background:#25D366;margin-left:8px}
 </style>
 </head>
 <body>
@@ -74,7 +78,7 @@
 <div class="hero">
   <h2>Your website, your WhatsApp and your invoices in Excel. Simple things, done well.</h2>
   <p>One person's work, backed by artificial intelligence, for small businesses. You get a written quote before we start.</p>
-  <a class="btn" href="mailto:info@nexibiza.es">Write to us: info@nexibiza.es</a>
+  <a class="btn" href="mailto:info@nexibiza.es">Write to us: info@nexibiza.es</a> <a class="btn wa" href="https://wa.me/34651881903?text=Hi%2C%20I%27m%20coming%20from%20nexibiza.es%20and%20I%27d%20like%20information" rel="noopener" target="_blank">Message us on WhatsApp</a><p class="wa-nota">If you write to us on WhatsApp, we will use your message only to reply to you. <a href="/#privacidad">See the privacy policy</a> (Spanish, binding version)</p>
 </div>
 
 <section id="servicios">
@@ -107,6 +111,7 @@
     <h3 style="color:#fff">Contact</h3>
     <p>Write to us and we will reply as soon as we can.</p>
     <p style="margin-top:14px"><a href="mailto:info@nexibiza.es">info@nexibiza.es</a></p>
+    <p style="margin-top:14px"><a class="btn wa" href="https://wa.me/34651881903?text=Hi%2C%20I%27m%20coming%20from%20nexibiza.es%20and%20I%27d%20like%20information" rel="noopener" target="_blank">Message us on WhatsApp</a></p><p class="wa-nota">If you write to us on WhatsApp, we will use your message only to reply to you. <a href="/#privacidad">See the privacy policy</a> (Spanish, binding version)</p>
     <form id="cf" style="max-width:480px;margin:22px auto 0;text-align:left" onsubmit="return enviar(event)">
       <label>Your name<br><input name="n" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></label>
       <label>Your email<br><input name="c" type="email" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></label>
@@ -124,5 +129,6 @@
   <a href="/#aviso-legal">Legal notice</a> · <a href="/#privacidad">Privacy policy</a> (Spanish: the Spanish version is the binding one; English version pending)<br>
   This website uses no cookies or analytics: there is nothing to accept.
 </footer>
+<a class="wa-float" href="https://wa.me/34651881903?text=Hi%2C%20I%27m%20coming%20from%20nexibiza.es%20and%20I%27d%20like%20information" rel="noopener" target="_blank" aria-label="WhatsApp">Message us on WhatsApp</a>
 </body>
 </html>
