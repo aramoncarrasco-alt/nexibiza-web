@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nex Ibiza Technology — Webs y asistentes con IA para pequeños negocios</title>
+<style>
+  :root{ --navy:#0B2545; --turq:#13C4A3; --white:#FFFFFF; --ink:#1c2b3a; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--ink);background:#f6f9fb;line-height:1.55}
+  header{background:var(--navy);color:var(--white);padding:18px 24px;display:flex;align-items:center;gap:16px}
+  header img{width:56px;height:56px;border-radius:12px}
+  header h1{font-size:1.35rem;font-weight:600}
+  header small{color:var(--turq);letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;display:block}
+  .hero{background:var(--navy);color:var(--white);text-align:center;padding:56px 24px 64px}
+  .hero h2{font-size:1.9rem;max-width:760px;margin:0 auto 16px;font-weight:600}
+  .hero p{max-width:640px;margin:0 auto 26px;color:#cfe3f5;font-size:1.05rem}
+  .btn{background:var(--turq);color:var(--navy);font-weight:700;padding:14px 34px;border-radius:999px;text-decoration:none;display:inline-block;font-size:1.05rem}
+  section{max-width:980px;margin:0 auto;padding:48px 24px}
+  h3{color:var(--navy);font-size:1.4rem;margin-bottom:20px;text-align:center}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--white);border:1px solid #e2ecf3;border-top:4px solid var(--turq);border-radius:12px;padding:20px}
+  .card h4{color:var(--navy);margin-bottom:8px;font-size:1.05rem}
+  .card .precio{color:var(--turq);font-weight:700;font-size:1.1rem;margin-top:10px}
+  .pasos{counter-reset:paso;max-width:640px;margin:0 auto}
+  .pasos li{list-style:none;background:var(--white);border-radius:12px;border:1px solid #e2ecf3;padding:16px 18px 16px 64px;position:relative;margin-bottom:12px}
+  .pasos li::before{counter-increment:paso;content:counter(paso);position:absolute;left:16px;top:14px;width:32px;height:32px;background:var(--navy);color:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .nota{font-size:.85rem;color:#5b6b7b;text-align:center;margin-top:18px}
+  .contacto{background:var(--navy);color:var(--white);text-align:center;border-radius:16px;padding:40px 24px}
+  .contacto a{color:var(--turq);font-weight:700;font-size:1.15rem}
+  footer{background:#081a30;color:#9fb4c8;text-align:center;padding:26px 24px;font-size:.8rem}
+  footer a{color:var(--turq);text-decoration:none;margin:0 10px}
+  .badge{display:inline-block;background:var(--turq);color:var(--navy);font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:8px}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.png" alt="Logo Nex Ibiza Technology">
+  <div><h1>Nex Ibiza Technology</h1><small>Hecho en Ibiza, con inteligencia artificial</small></div>
+</header>
+
+<div class="hero">
+  <h2>Tu web, tu WhatsApp y tus facturas en Excel. Cosas sencillas, bien hechas.</h2>
+  <p>Trabajo de una persona, apoyado en inteligencia artificial, para pequeñas empresas. Te damos el presupuesto por escrito antes de empezar.</p>
+  <a class="btn" href="mailto:info@nexibiza.es">Escríbenos: info@nexibiza.es</a>
+</div>
+
+<section>
+  <h3>Servicios <span class="badge">presupuesto por escrito</span></h3>
+  <div class="cards">
+    <div class="card"><h4>Landing page</h4><p>Una página para vender o para que te llamen, con textos y formulario.</p><p class="precio">Precio por escrito</p></div>
+    <div class="card"><h4>Web completa para tu negocio</h4><p>De 4 a 8 páginas: inicio, servicios, contacto y lo que tu negocio necesite.</p><p class="precio">Precio por escrito</p></div>
+    <div class="card"><h4>Chatbot de WhatsApp con IA</h4><p>Responde solo a las preguntas habituales de tus clientes. Pago único.</p><p class="precio">Precio por escrito</p></div>
+    <div class="card"><h4>Operación mensual del chatbot</h4><p>Lo mantenemos al día. Los mensajes que cobra Meta se pagan aparte. Opcional.</p><p class="precio">Precio por escrito</p></div>
+    <div class="card"><h4>Pack web + chatbot</h4><p>Landing page + chatbot de WhatsApp: juntos salen más baratos.</p><p class="precio">Precio por escrito</p></div>
+    <div class="card"><h4>Formulario que avisa a tu equipo</h4><p>Cada solicitud se guarda en una hoja y tu equipo recibe el aviso en pocos minutos.</p><p class="precio">Precio por escrito</p></div>
+    <div class="card"><h4>Albaranes y facturas a Excel</h4><p>De papel o PDF a una hoja ordenada, sin copiar a mano.</p><p class="precio">Precio por escrito</p></div>
+  </div>
+  <p class="nota">El precio cerrado se da por escrito tras una conversación gratuita. Sin permanencia. Si hay coste de dominio, alojamiento o cuota de una plataforma, se avisa antes y lo paga el cliente. No hacemos asesoría legal, médica o fiscal.</p>
+</section>
+
+<section>
+  <h3>Cómo trabajamos</h3>
+  <ol class="pasos">
+    <li><strong>Nos cuentas qué necesitas.</strong> Por correo electrónico. Sin llamadas en frío.</li>
+    <li><strong>Te damos presupuesto por escrito.</strong> Cerrado, antes de empezar.</li>
+    <li><strong>Hacemos una prueba con tus muestras.</strong> Ves el resultado antes de decidir.</li>
+    <li><strong>Entregamos y revisamos.</strong> Una persona revisa el trabajo de la IA antes de entregar.</li>
+  </ol>
+  <p class="nota">Un asistente automático se presenta siempre como tal y te ofrece hablar con una persona directamente.</p>
+</section>
+
+<section>
+  <div class="contacto">
+    <h3 style="color:#fff">Contacto</h3>
+    <p>Escríbenos y te respondemos lo antes posible.</p>
+    <p style="margin-top:14px"><a href="mailto:info@nexibiza.es">info@nexibiza.es</a></p>
+    <form id="cf" style="max-width:480px;margin:22px auto 0;text-align:left" onsubmit="return enviar(event)">
+      <label>Tu nombre<br><input name="n" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></label>
+      <label>Tu correo<br><input name="c" type="email" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></label>
+      <label>Qué necesitas<br><textarea name="m" rows="4" required style="width:100%;padding:10px;border-radius:8px;border:0;margin:4px 0 12px"></textarea></label>
+      <label style="font-size:.85rem"><input type="checkbox" required> He leído la <a href="#privacidad" style="font-size:.85rem">política de privacidad</a>. Usaremos tus datos solo para responderte.</label>
+      <p style="margin-top:14px;text-align:center"><button class="btn" style="border:0;cursor:pointer">Preparar correo</button></p>
+      <p style="font-size:.8rem;color:#9fb4c8;text-align:center;margin-top:8px">Se abre tu programa de correo con el mensaje listo. No guardamos nada en esta web.</p>
+    </form>
+    <script>function enviar(e){e.preventDefault();var f=e.target;var b=encodeURIComponent("Nombre: "+f.n.value+"\nCorreo: "+f.c.value+"\n\n"+f.m.value);location.href="mailto:info@nexibiza.es?subject="+encodeURIComponent("Consulta desde la web")+"&body="+b;return false}</script>
+  </div>
+</section>
+
+<style>.legal{max-width:820px;margin:0 auto;padding:32px 24px;line-height:1.55}.legal h2{margin-bottom:12px}.legal h3{margin-top:18px;font-size:1.05rem}.legal table{border-collapse:collapse;width:100%;font-size:.9rem}.legal td{border:1px solid #ccd;padding:6px;vertical-align:top}</style>
+<section id="aviso-legal" class="legal">
+<h2>AVISO LEGAL</h2>
+<h3>1. Titular del sitio web</h3>
+<p>Titular: Antonio Ramon Carrasco (persona física)</p>
+<p>NIF: 41456627R</p>
+<p>Nombre comercial: Nex Ibiza Technology</p>
+<p>Dirección: Avenida San Agustín 9, Cala de Bou, Ibiza</p>
+<p>Correo electrónico: info@nexibiza.es</p>
+<p>Contacto: enlace «Contacto» de esta web, que abre tu programa de correo para escribir a info@nexibiza.es.</p>
+<h3>2. Datos registrales</h3>
+<p>No aplica: el titular es una persona física y no figura inscrito en el Registro Mercantil.</p>
+<h3>3. Actividad</h3>
+<p>Este sitio ofrece servicios con inteligencia artificial para pequeñas empresas y materiales de ayuda para el sector de la restauración.</p>
+<p>Esta web no publica precios. El presupuesto se entrega por escrito antes de contratar e indica el precio y el IVA aplicable.</p>
+<p>Este sitio no ofrece actividades sujetas a autorización administrativa previa ni a una profesión regulada.</p>
+<h3>4. Condiciones de uso</h3>
+<p>El acceso y uso del sitio atribuyen la condición de usuario e implican aceptar este aviso. El usuario se compromete a usarlo de forma lícita y a no dañarlo ni usarlo para fines contrarios a la ley.</p>
+<h3>5. Propiedad intelectual</h3>
+<p>Los textos, imágenes, diseños y demás contenidos del sitio son del titular o se usan con permiso. No se pueden copiar ni distribuir sin permiso del titular, salvo lo que permita la ley.</p>
+<h3>6. Enlaces y responsabilidad</h3>
+<p>El titular se esfuerza por que la información sea correcta, pero no garantiza que esté libre de errores. El sitio puede enlazar a páginas de terceros, que no controla. Esta cláusula no limita derechos que la ley reconoce al consumidor.</p>
+<h3>7. Contenido generado con inteligencia artificial</h3>
+<p>Parte de los contenidos de este sitio (voces, imágenes o textos) se ha generado con inteligencia artificial.</p>
+<h3>8. Protección de datos y cookies</h3>
+<p>Información sobre el tratamiento de datos personales: enlace a la Política de privacidad.</p>
+<p>Cookies: este sitio no usa cookies.</p>
+<h3>9. Ley aplicable</h3>
+<p>Este aviso se rige por la ley española.</p>
+<p>Fecha de última actualización: 8 de diciembre de 2026</p>
+<p><a href="#">Volver arriba</a></p></section>
+<section id="privacidad" class="legal">
+<h2>POLÍTICA DE PRIVACIDAD</h2>
+<h3>1. Quién es el responsable</h3>
+<p>Responsable: Antonio Ramon Carrasco, persona física</p>
+<p>Nombre comercial: Nex Ibiza Technology</p>
+<p>Contacto: el enlace «Contacto» de esta web abre tu programa de correo para escribir a info@nexibiza.es</p>
+<p>Correo electrónico: info@nexibiza.es</p>
+<h3>2. Qué datos tratamos, para qué y con qué base</h3>
+<table><tr><td></td><td>Qué</td><td>Para qué</td><td>Base</td><td>Cuánto tiempo</td><td></td></tr><tr><td></td><td>Mensajes que nos escribes por correo (tu nombre, tu correo y lo que cuentes)</td><td>Responder tu consulta</td><td>Tu consentimiento al enviarlo (RGPD art. 6.1.a) o la medida precontractual que pides (6.1.b)</td><td>El tiempo necesario para atender tu consulta y, después, hasta 12 meses desde la última comunicación. Luego se suprimen, o se bloquean si una obligación legal lo exige</td><td></td></tr><tr><td></td><td>Datos de clientes: nombre, contacto y datos del servicio contratado</td><td>Prestar el servicio y cobrarlo</td><td>Contrato (6.1.b) y obligaciones legales (6.1.c)</td><td>Durante el servicio y después los plazos que fijen las leyes aplicables (por ejemplo, fiscales y mercantiles)</td><td></td></tr><tr><td></td><td>Datos de contacto de empresas tomados de su web pública (nombre de la empresa y correo profesional publicado en su web; nombre y cargo solo si su web los publica)</td><td>Un único contacto comercial profesional</td><td>Interés legítimo nuestro en presentar nuestros servicios a empresas que pueden necesitarlos, con un único mensaje profesional (RGPD art. 6.1.f; LOPDGDD art. 19)</td><td>3 meses si no hay respuesta. Si pides la baja, solo guardamos tu dirección de correo en una lista de exclusión para no volver a escribirte (LOPDGDD art. 23)</td><td></td></tr></table>
+<p>Si te escribimos sin que antes nos hayas contactado, los datos que tratamos son el nombre de tu empresa y tu correo profesional publicado en su web (y tu nombre y cargo solo si la web los publica), y proceden de la página web pública de tu empresa. Puedes oponerte en cualquier momento y te damos de baja.</p>
+<p>No tomamos decisiones automatizadas ni elaboramos perfiles que te afecten.</p>
+<h3>3. A quién se comunican los datos</h3>
+<p>Esta web no recibe ni guarda tus datos: el enlace «Contacto» solo abre tu programa de correo, y los datos nos llegan cuando tú envías el mensaje. No usa cookies ni recursos externos ni chatbot. No se venden. Los tratan proveedores que nos prestan servicios, como encargados y con contrato:</p>
+<p>• GitHub (alojamiento de la web), en EE. UU., con las garantías que exige el RGPD para transferencias internacionales.</p>
+<p>• DonDominio (dominio y correo electrónico, desde donde enviamos y recibimos los mensajes), en España.</p>
+<p>• Microsoft (copias internas de los correos en nuestras cuentas de trabajo), con las garantías que exige el RGPD si los datos salen del Espacio Económico Europeo.</p>
+<p>Los correos comerciales se envían uno a uno, sin herramientas de seguimiento ni píxeles de lectura.</p>
+<p>Se comunicarán a la administración cuando una ley lo exija.</p>
+<h3>4. Tus derechos</h3>
+<p>Puedes pedir acceso, rectificación, supresión, limitación, oposición y portabilidad de tus datos, y retirar tu consentimiento cuando se base en él, escribiendo a info@nexibiza.es. Responderemos en un mes como máximo (ampliable en casos complejos, con aviso). Para ejercer un derecho podemos pedirte que acredites quién eres. Tienes derecho a reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+<h3>5. Si no nos das los datos</h3>
+<p>Para escribirnos, si no das tu correo no podemos responderte. Para un servicio contratado, son necesarios para prestarlo.</p>
+<h3>6. Menores</h3>
+<p>Este sitio no está dirigido a menores de 14 años.</p>
+<h3>7. Cambios</h3>
+<p>Si cambiamos esta política, publicaremos la nueva versión aquí con su fecha.</p>
+<p>Fecha de última actualización: 8 de diciembre de 2026</p>
+<p><a href="#">Volver arriba</a></p></section>
+<footer>
+  Nex Ibiza Technology · Ibiza<br>
+  <a href="#aviso-legal">Aviso legal</a> · <a href="#privacidad">Política de privacidad</a><br>
+  Esta web no usa cookies ni analítica: no hay nada que aceptar.
+</footer>
+</body>
+</html>
