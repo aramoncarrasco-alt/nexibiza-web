@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Diagnóstico IA para tu negocio · Nex Ibiza Technology</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f8f9;color:#12303a;font-size:18px;line-height:1.5}
+main{max-width:640px;margin:0 auto;padding:20px}
+h1{font-size:26px;margin:.4em 0}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 2px 8px #0002;margin:16px 0}
+button,a.btn{display:block;width:100%;box-sizing:border-box;text-align:center;font-size:19px;padding:14px;margin:10px 0;border:2px solid #0a8a8a;border-radius:10px;background:#fff;color:#0a5a5a;cursor:pointer;text-decoration:none}
+button:hover,button:focus,a.btn:focus{background:#d8f3f3}
+button.main,a.btn.main{background:#0a8a8a;color:#fff}
+.bar{height:10px;background:#cfe3e6;border-radius:6px}.bar i{display:block;height:10px;background:#0a8a8a;border-radius:6px}
+small{color:#456}
+label{display:block;margin:10px 0 4px}input,textarea{width:100%;box-sizing:border-box;font-size:18px;padding:10px;border:1px solid #789;border-radius:8px}
+.hide{display:none}li{margin:8px 0}
+</style></head><body><main>
+<h1>Diagnóstico IA para tu negocio</h1>
+<small>6 preguntas, 2 minutos. No guardamos tus respuestas: todo se calcula en tu móvil.</small>
+<div id="quiz" class="card"></div>
+<div id="result" class="card hide"></div>
+<div id="contact" class="card hide">
+<h2>¿Quieres que te contactemos?</h2>
+<label for="n">Tu nombre</label><input id="n" autocomplete="name">
+<label for="t">Teléfono o correo</label><input id="t" autocomplete="tel">
+<label for="m">Mensaje (opcional)</label><textarea id="m" rows="3"></textarea>
+<a class="btn main" id="send" href="#">Enviar por correo</a>
+<small>Se abrirá tu aplicación de correo con el mensaje listo para info@nexibiza.es. Nada se envía hasta que tú pulses enviar.</small>
+</div>
+<small>Nex Ibiza Technology · info@nexibiza.es · Versión de prueba 0.1</small>
+<script>
+var Q=[
+{q:"¿Cuántas personas trabajan en tu negocio?",a:[["Solo yo",0],["De 2 a 5",1],["Más de 5",2]]},
+{q:"¿Cómo te escriben ahora los clientes?",a:[["Sobre todo por WhatsApp",2],["Teléfono y correo",1],["Casi no recibo mensajes",0]]},
+{q:"¿Cuánto tiempo pierdes al día respondiendo lo mismo?",a:[["Menos de 30 minutos",0],["Entre 30 min y 2 horas",1],["Más de 2 horas",2]]},
+{q:"¿Cómo llevas facturas y albaranes?",a:[["A mano o en papel",2],["En Excel",1],["Con un programa propio",0]]},
+{q:"¿Tienes web propia?",a:[["No",2],["Sí, pero antigua",1],["Sí, y está al día",0]]},
+{q:"¿Qué te gustaría mejorar primero?",a:[["Atender clientes más rápido",0],["Ordenar papeles y facturas",1],["Que me encuentren en internet",2]]}];
+var i=0,pts=[],ans=[];
+function show(){var c=document.getElementById('quiz');if(i>=Q.length)return fin();
+var h='<div class="bar"><i style="width:'+(i/Q.length*100)+'%"></i></div><p><b>Pregunta '+(i+1)+' de '+Q.length+'</b></p><h2>'+Q[i].q+'</h2>';
+Q[i].a.forEach(function(o,k){h+='<button data-k="'+k+'">'+o[0]+'</button>'});c.innerHTML=h;
+c.querySelectorAll('button').forEach(function(b){b.onclick=function(){var k=+b.dataset.k;pts[i]=Q[i].a[k][1];ans[i]=Q[i].a[k][0];if(i==5)pts[5]=k;i++;show()}})}
+function fin(){document.getElementById('quiz').classList.add('hide');
+var chat=pts[1]*2+pts[2]*2, adm=(pts[3]*2)+(pts[0]>0?1:0), web=pts[4]*2, goal=pts[5];
+var sc=[["Atención al cliente por WhatsApp con IA",chat+(goal==0?2:0)],["Facturas y albaranes en Excel automáticos",adm+(goal==1?2:0)],["Web sencilla para que te encuentren",web+(goal==2?2:0)]];
+sc.sort(function(a,b){return b[1]-a[1]});
+var h='<h2>Tu diagnóstico</h2><p>Por lo que nos cuentas, estas son las mejoras que más te ayudarían, de más a menos:</p><ol>';
+sc.forEach(function(s){h+='<li><b>'+s[0]+'</b></li>'});
+h+='</ol><p>Es una orientación general, no un presupuesto. Si quieres, te explicamos cada paso sin compromiso.</p>';
+var r=document.getElementById('result');r.innerHTML=h;r.classList.remove('hide');
+document.getElementById('contact').classList.remove('hide');window.RES=sc.map(function(s){return s[0]}).join('; ')}
+document.getElementById('send').onclick=function(e){e.preventDefault();
+var b='Hola, he hecho el Diagnóstico IA.%0D%0ANombre: '+encodeURIComponent(document.getElementById('n').value)+'%0D%0AContacto: '+encodeURIComponent(document.getElementById('t').value)+'%0D%0AMejoras sugeridas: '+encodeURIComponent(window.RES)+'%0D%0AMensaje: '+encodeURIComponent(document.getElementById('m').value);
+location.href='mailto:info@nexibiza.es?subject='+encodeURIComponent('Diagnóstico IA')+'&body='+b};
+show();
+</script></main></body></html>
