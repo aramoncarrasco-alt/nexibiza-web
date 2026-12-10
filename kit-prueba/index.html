@@ -107,7 +107,6 @@ if(r.alerg!="no")f.push("Matriz de alérgenos (F03) + cartel de alérgenos A4");
 f.push("Cartel de fruta cortada, si cortas fruta o verdura");
 f.push("Registro de formación con una fila por trabajador (hoja adicional si sois más de 12)");
 if(r.locales=="2")f.push("Un cuestionario y un libro por local, con el nombre del local en cada ficha");
-if(r.central=="si")f.push("Libro de cocina central: F29, F30 destacada, F21 + ALERTAS, F15 proveedores, F12 verificación; diagrama y análisis REPARTO/CATERING");
 if(r.receptor=="si")f.push("Local receptor: F04 con la nota «producto de cocina central» + F01 + F05");
 f.push("Anexo autonómico: Illes Balears; el resto, en preparación");
 return f}
@@ -122,9 +121,10 @@ h+='<li>Locales: <b>'+r.locales+'</b></li>';
 h+='<li>Cocina central: <b>'+(r.central=="si"?"Sí":"No")+'</b></li>';
 h+='<li>Receptor de cocina central: <b>'+(r.receptor=="si"?"Sí":"No")+'</b></li>';
 h+='<li>Alérgenos: <b>'+({si:"Sí",ns:"No lo sé (se incluye por seguridad)",no:"No"}[r.alerg])+'</b></li></ul>';
-h+='<h3>Tu kit adaptado llevaría (borrador, regla v1.5 sin validar):</h3><ul>';
+if(r.central=="si"){h+='<h3>Aviso importante</h3><p style="background:#fff3cd;border:2px solid #c99a00;border-radius:10px;padding:12px"><b>Tu caso puede necesitar un registro sanitario distinto. Escríbenos antes de usar el kit:</b> appccsinlios@outlook.es</p>';}
+else{h+='<h3>Tu kit adaptado llevaría (borrador, regla v1.5 sin validar):</h3><ul>';
 fichas().forEach(function(x){h+='<li>'+x+'</li>'});
-h+='</ul><p><small>Lista provisional de prueba: la regla definitiva de qué lleva cada tipo de local la fija el equipo. Es una herramienta de apoyo. No sustituye a tu sistema de autocontrol y no prometemos pasar una inspección.</small></p>';
+h+='</ul><p><small>Lista provisional de prueba: la regla definitiva de qué lleva cada tipo de local la fija el equipo. Es una herramienta de apoyo. No sustituye a tu sistema de autocontrol y no prometemos pasar una inspección.</small></p>';}
 h+='<button class="main" onclick="i=0;r={};show()">Empezar otra prueba</button><button onclick="i=Q.length-1;show()">← Cambiar la última respuesta</button>';
 c.innerHTML=h}
 show();
