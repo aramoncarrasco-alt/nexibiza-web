@@ -20,7 +20,7 @@ label{display:block;margin:10px 0 4px}input{width:100%;box-sizing:border-box;fon
 </style></head><body><main>
 <h1>APPCC Sin Líos</h1>
 <p><b>Kit APPCC para hostelería. Claro y sin líos.</b></p>
-<div class="test"><b>Versión de prueba · Kit disponible próximamente.</b> BORRADOR (v0.2b, SIN VALIDAR). Esta página no es pública ni está a la venta. Textos de Comercial pendientes de revisión de la DG y de Jurídico, y de la vista de Toni. En la prueba usa solo centros inventados: no escribas datos reales.</div>
+<div class="test"><b>Versión de prueba · Kit disponible próximamente.</b> BORRADOR (v0.3, SIN VALIDAR). Esta página no es pública ni está a la venta. Textos de Comercial pendientes de revisión de la DG y de Jurídico, y de la vista de Toni. En la prueba usa solo centros inventados: no escribas datos reales.</div>
 <div class="card"><h2>Los registros de tu bar, cafetería o restaurante, listos para imprimir y rellenar.</h2>
 <p>Un kit pensado para quien lleva el día a día de un local pequeño y no quiere perderse entre papeles.</p>
 <div class="soon">Disponible próximamente</div>
@@ -29,7 +29,7 @@ label{display:block;margin:10px 0 4px}input{width:100%;box-sizing:border-box;fon
 <div class="card"><h2>¿Qué es?</h2>
 <p>APPCC Sin Líos es un kit de fichas y materiales para dejar por escrito los controles de higiene y seguridad alimentaria de un bar, una cafetería o un restaurante pequeño. Lo explicamos en lenguaje llano, para que quien trabaja detrás de la barra lo entienda a la primera.</p>
 <p><b>Importante:</b> el kit te ayuda a dejar registro de tus controles. Se adapta a los datos de tu local. Te ayuda a llevar tu autocontrol; la responsabilidad sigue siendo del titular. No sustituye a una asesoría técnica.</p>
-<p><b>Anexos autonómicos:</b> Illes Balears; el resto, en preparación.</p></div>
+</div>
 
 <div class="card"><h2>¿Para quién es?</h2>
 <ul><li>Bares y cafeterías, con cocina o sin ella.</li><li>Restaurantes pequeños.</li><li>Locales con reparto o catering (con análisis de peligros propio).</li></ul>
@@ -59,23 +59,28 @@ label{display:block;margin:10px 0 4px}input{width:100%;box-sizing:border-box;fon
 <details><summary>¿Es un plan hecho a medida?</summary><p>El kit se adapta a los datos que nos das de tu local. No sustituye a una asesoría técnica ni a un plan hecho por un técnico que visite tu establecimiento. La responsabilidad del autocontrol sigue siendo del titular.</p></details>
 <details><summary>¿La formación da un carné o un certificado?</summary><p>No. Es material de apoyo. No es un carné, ni un certificado, ni una acreditación oficial. La responsabilidad de la formación del personal es del titular del local.</p></details>
 <details><summary>¿Qué no cubre?</summary><p>Los procesos de riesgo como conservas, envasado al vacío, ahumados o cocinado a baja temperatura. Tampoco incluye un plan de prevención del desperdicio alimentario: la Ley 1/2025 puede exigirlo según el tamaño de tu empresa; consúltalo con un técnico.</p></details>
-<details><summary>¿Y la Legionella?</summary><p>Tu local tiene instalaciones de agua que entran en el RD 487/2022. El titular es responsable de su control. Consulta con tu empresa de mantenimiento o con tu autoridad sanitaria qué plan te corresponde.</p></details>
+<details><summary>¿Y la Legionella?</summary><p>Si tu local tiene instalaciones de agua que entran en el RD 487/2022 (agua sanitaria, y humidificadores o fuentes con aerosoles si los hay), el titular es responsable de su control. Consulta con tu empresa de mantenimiento o con tu autoridad sanitaria qué plan te corresponde.</p></details>
 <details><summary>¿En qué formato se entrega?</summary><p>PDF para imprimir y Excel para editar.</p></details></div>
 
 <div class="card"><h2>Contacto</h2><p><b>Escríbenos y te avisamos:</b> appccsinlios@outlook.es</p>
-<p><small>[Aviso legal y política de privacidad: texto pendiente de Jurídico.]</small></p></div>
+<p><small>[Titular del sitio (art. 10 LSSI): pendiente de quién es el titular real, decisión de Toni. Aviso legal y política de privacidad: texto pendiente de Jurídico.]</small></p></div>
 
+<div class="card"><h2>Regalo</h2><p>[Regalo con formulario: texto pendiente de Comercial.]</p></div>
+<div class="card"><h2>Formación online · próximamente</h2><p>Higiene alimentaria para manipuladores, en claro y sin líos. Un curso online para el personal de bares, cafeterías y restaurantes pequeños, unido al kit APPCC Sin Líos: lo que el kit deja por escrito, el curso lo explica. Lecciones cortas, con casos prácticos y un test final. Es formación interna del establecimiento: no es un título oficial, ni un carné, ni una acreditación. <b>Disponible próximamente.</b> Escríbenos y te avisamos: <b>appccsinlios@outlook.es</b></p></div>
 <div class="card" id="bot"><h2>Prueba: asistente para preparar tu kit</h2>
 <small>Preguntas paso a paso. Sin coste. Respuestas fijas, sin inteligencia artificial. Solo centros inventados.</small>
 <div id="quiz"></div></div>
 
-<small>appccsinlios@outlook.es · borrador v0.2b SIN VALIDAR</small>
+<small>APPCC Sin Líos · Un proyecto de Nex Ibiza · appccsinlios@outlook.es · borrador v0.3 SIN VALIDAR</small>
 <script>
 var Q=[
 {k:"tipo",q:"¿Qué tipo de local es?",a:[["Bar sin cocina","sc"],["Bar con cocina","cc"],["Restaurante","re"],["Reparto o catering","rr"]]},
 {k:"hace",q:"En este local, ¿qué hacéis con la comida?",a:[["Solo la servimos","sirve"],["La recalentamos","recalienta"],["Cocinamos (elaboramos)","cocina"]]},
+{k:"prepara",q:"¿Preparáis comida en el local aunque no tengáis cocina (bocadillos, tapas frías, raciones)?",a:[["No","no"],["Sí","si"]]},
+{k:"verdura",q:"¿Servís verdura o fruta cruda preparada aquí (la laváis, cortáis o aliñáis)?",a:[["No","no"],["Sí","si"]]},
 {k:"fritura",q:"¿Usáis freidora o aceite de fritura?",a:[["No","no"],["Sí","si"]]},
 {k:"pescado",q:"¿Servís pescado crudo o poco cocinado?",a:[["No","no"],["Sí","si"]]},
+{k:"huevo",q:"¿Elaboráis platos con huevo crudo o poco hecho (tortilla poco cuajada, mayonesa o alioli caseros)?",a:[["No","no"],["Sí","si"]]},
 {k:"personal",q:"¿Cuántas personas trabajan en el local?",a:[["1 o 2","1"],["De 3 a 6","3"],["Más de 6","7"]]},
 {k:"locales",q:"¿Cuántos locales tienes?",a:[["1","1"],["2 o más","2"]]},
 {k:"central",q:"¿Es cocina central (elabora para servir en OTROS locales o a terceros)?",a:[["No","no"],["Sí","si"]]},
@@ -93,21 +98,20 @@ c.innerHTML=h}
 function pick(j){r[Q[i].k]=Q[i].a[j][1];i++;show()}
 function back(){i--;show()}
 function fichas(){
-var f=["Limpieza por zonas y diluciones (F02)","Recepción de productos (F04)","Rotación de fechas (F05)","Formación del personal (F06)","Agua de consumo (F08)","Incidencias y acciones correctoras (F10)","Observación práctica (F11)","Comprobación de termómetros (F12b)","Apertura y cierre diario (F16)","Registro de formación individual","Lista de revisión previa a la inspección","Carteles de lavado de manos y de alérgenos"];
+var f=["Limpieza por zonas y diluciones (F02)","Recepción de productos (F04)","Rotación de fechas (F05)","Formación del personal (F06)","Registro de formación individual","Agua de consumo (F08)","Incidencias y acciones correctoras (F10)","Observación práctica (F11)","Apertura y cierre diario (F16)","Matriz de alérgenos (F03) + cartel de alérgenos A4","Control de plagas (F09)","Proveedores (F15)","Residuos (F13)","Comprobación de termómetros (F12b), si tienes neveras, cámaras o termómetro","Lista de revisión previa a la inspección","Carteles de lavado de manos y de alérgenos"];
 f.push("Temperaturas (F01), una línea por equipo, si tienes cámaras o neveras");
-if(r.hace=="cocina"){f.push("Vida útil de elaborados (F21) + hoja ALERTAS");f.push("Vegetales crudos (F22), solo si trabajas verdura cruda");f.push("Análisis de peligros y diagrama: "+(r.tipo=="re"?"RESTAURANTE":"BAR CON COCINA"));}
-else{f.push("Análisis de peligros y diagrama: BAR SIN COCINA");f.push("Vegetales crudos (F22), solo si manipulas verdura cruda");}
+if(r.hace=="cocina"){f.push("Vida útil de elaborados (F21) + hoja ALERTAS");f.push("Elaboración y cocinado (F17)");f.push("Análisis de peligros y diagrama: "+(r.tipo=="re"?"RESTAURANTE":"BAR CON COCINA"));}
+else{if(r.prepara=="si")f.push("Vida útil de elaborados (F21) + hoja ALERTAS");f.push("Análisis de peligros y diagrama: BAR SIN COCINA");}
+if(r.verdura=="si")f.push("Vegetales crudos (F22)");
 if(r.tipo=="rr"){f.push("Comida para llevar / reparto (F29)");f.push("Diagrama y análisis REPARTO");}
 f.push("Comidas testigo (F30), si hacéis comida testigo");
 if(r.pescado=="si")f.push("Pescado crudo (F19) + cartel anisakis");
 if(r.fritura=="si")f.push("Aceites de fritura (F14)");
-f.push("Control de plagas (F09), si lo tienes contratado o plan propio");
-if(r.alerg!="no")f.push("Matriz de alérgenos (F03) + cartel de alérgenos A4");
+if(r.huevo=="si")f.push("Elaboración con huevo crudo (F20): pieza en preparación, aún no está en el kit");
 f.push("Cartel de fruta cortada, si cortas fruta o verdura");
 f.push("Registro de formación con una fila por trabajador (hoja adicional si sois más de 12)");
 if(r.locales=="2")f.push("Un cuestionario y un libro por local, con el nombre del local en cada ficha");
-if(r.receptor=="si")f.push("Local receptor: F04 con la nota «producto de cocina central» + F01 + F05");
-f.push("Anexo autonómico: Illes Balears; el resto, en preparación");
+if(r.receptor=="si")f.push("Local receptor de cocina central: tu kit según tu tipo de local, más la nota en la ficha de recepción (F04): «Producto recibido de cocina central: comprobar la etiqueta (producto, fecha de elaboración y caducidad), la temperatura al recibirlo y anotar el lote para la trazabilidad»");
 return f}
 function fin(){
 var c=document.getElementById('quiz'),h='<h3>Resumen para que lo revises</h3><ul>';
@@ -119,9 +123,12 @@ h+='<li>Personal: <b>'+({1:"1 o 2",3:"3 a 6",7:"más de 6"}[r.personal])+'</b></
 h+='<li>Locales: <b>'+r.locales+'</b></li>';
 h+='<li>Cocina central: <b>'+(r.central=="si"?"Sí":"No")+'</b></li>';
 h+='<li>Receptor de cocina central: <b>'+(r.receptor=="si"?"Sí":"No")+'</b></li>';
-h+='<li>Alérgenos: <b>'+({si:"Sí",ns:"No lo sé (se incluye por seguridad)",no:"No"}[r.alerg])+'</b></li></ul>';
+h+='<li>Alérgenos: <b>'+({si:"Sí",ns:"No lo sé (se incluye por seguridad)",no:"No"}[r.alerg])+'</b></li>';
+h+='<li>Prepara sin cocina: <b>'+(r.prepara=="si"?"Sí":"No")+'</b></li>';
+h+='<li>Verdura o fruta cruda preparada: <b>'+(r.verdura=="si"?"Sí":"No")+'</b></li>';
+h+='<li>Huevo crudo o poco hecho: <b>'+(r.huevo=="si"?"Sí":"No")+'</b></li></ul>';
 if(r.central=="si"){h+='<h3>Aviso importante</h3><p style="background:#fff3cd;border:2px solid #c99a00;border-radius:10px;padding:12px"><b>Tu caso puede necesitar un registro sanitario distinto. Escríbenos antes de usar el kit:</b> appccsinlios@outlook.es</p>';}
-else{h+='<h3>Tu kit adaptado llevaría (borrador, regla v1.5 sin validar):</h3><ul>';
+else{h+='<h3>Tu kit adaptado llevaría (borrador, regla v1.6 sin validar):</h3><ul>';
 fichas().forEach(function(x){h+='<li>'+x+'</li>'});
 h+='</ul><p><small>Lista provisional de prueba: la regla definitiva de qué lleva cada tipo de local la fija el equipo. Es una herramienta de apoyo. No sustituye a tu sistema de autocontrol y no prometemos pasar una inspección.</small></p>';}
 h+='<button class="main" onclick="i=0;r={};show()">Empezar otra prueba</button><button onclick="i=Q.length-1;show()">← Cambiar la última respuesta</button>';
